@@ -6,9 +6,7 @@ import { useNavigate } from 'react-router';
 
 const HeroSection = () => {
   const navigate = useNavigate();
-  const handlePricing = () =>{
-    // navigate('/pricing')
-  }
+  
   return (
     <section className="relative min-h-[calc(100vh-80px)] flex flex-col lg:flex-row items-center overflow-hidden bg-white px-6 md:px-12 py-12 lg:py-0 mt-8">
       
@@ -56,10 +54,10 @@ const HeroSection = () => {
         </p>
 
         <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 mb-12">
-          <button className="bg-gradient-to-r from-blue-600 to-blue-400 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-blue-200 hover:scale-105 transition-all flex items-center justify-center gap-2">
+          <button className="bg-gradient-to-r from-blue-600 to-blue-400 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-blue-200 hover:scale-105 transition-all flex items-center justify-center gap-2" onClick={()=>navigate('/ride')}>
             Have A Ride <ArrowRight size={20} />
           </button>
-          <button className="border-2 border-slate-300 text-slate-600 px-8 py-4 rounded-xl font-bold text-lg hover:border-blue-600 hover:text-blue-600 transition-all" onClick={handlePricing}>
+          <button className="border-2 border-slate-300 text-slate-600 px-8 py-4 rounded-xl font-bold text-lg hover:border-blue-600 hover:text-blue-600 transition-all" onClick={()=>navigate('/contact')}>
             Support
           </button>
         </div>

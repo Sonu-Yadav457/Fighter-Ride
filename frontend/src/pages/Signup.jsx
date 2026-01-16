@@ -46,7 +46,7 @@ const SignupPage = () => {
         .then(response => {
         //   alert("Signup Successful!");
           setIsSubmitting(false);
-          navigate('/ride');
+          navigate('/login');
         })
         .catch(error => {
           alert("Signup Failed. Please try again.");
